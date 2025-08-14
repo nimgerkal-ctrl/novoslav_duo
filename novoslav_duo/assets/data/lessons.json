@@ -1,0 +1,325 @@
+{
+  "lessons": [
+    {
+      "id": "L1",
+      "title": "Podstawy 1 — Zaimek i 'byti'",
+      "xpReward": 15,
+      "vocab": [
+        {
+          "latin": "ja",
+          "cyrillic": "ја",
+          "hebrew": "יא",
+          "pl": "ja"
+        },
+        {
+          "latin": "ty",
+          "cyrillic": "ти",
+          "hebrew": "תי",
+          "pl": "ty"
+        },
+        {
+          "latin": "on",
+          "cyrillic": "он",
+          "hebrew": "און",
+          "pl": "on"
+        },
+        {
+          "latin": "ona",
+          "cyrillic": "она",
+          "hebrew": "אונה",
+          "pl": "ona"
+        },
+        {
+          "latin": "byti",
+          "cyrillic": "быти",
+          "hebrew": "בייתי",
+          "pl": "być"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multipleChoice",
+          "promptPl": "Wybierz: 'ja' w wybranym alfabecie",
+          "correctIndex": 0,
+          "options": [
+            {
+              "latin": "ja",
+              "cyrillic": "ја",
+              "hebrew": "יא",
+              "pl": "ja"
+            },
+            {
+              "latin": "ty",
+              "cyrillic": "ти",
+              "hebrew": "תי",
+              "pl": "ty"
+            },
+            {
+              "latin": "on",
+              "cyrillic": "он",
+              "hebrew": "און",
+              "pl": "on"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "promptPl": "Dopasuj zaimki do tłumaczeń",
+          "options": [
+            {
+              "latin": "ja",
+              "cyrillic": "ја",
+              "hebrew": "יא",
+              "pl": "ja"
+            },
+            {
+              "latin": "ty",
+              "cyrillic": "ти",
+              "hebrew": "תי",
+              "pl": "ty"
+            },
+            {
+              "latin": "on",
+              "cyrillic": "он",
+              "hebrew": "און",
+              "pl": "on"
+            },
+            {
+              "latin": "ona",
+              "cyrillic": "она",
+              "hebrew": "אונה",
+              "pl": "ona"
+            }
+          ]
+        },
+        {
+          "type": "typeIn",
+          "promptPl": "Napisz 'być' w Novoslav (infinitiv) — w wybranym alfabecie",
+          "correctIndex": 0,
+          "options": [
+            {
+              "latin": "byti",
+              "cyrillic": "быти",
+              "hebrew": "בייתי",
+              "pl": "być"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L2",
+      "title": "Podstawy 2 — Jedzenie",
+      "xpReward": 20,
+      "vocab": [
+        {
+          "latin": "voda",
+          "cyrillic": "вода",
+          "hebrew": "וודא",
+          "pl": "woda"
+        },
+        {
+          "latin": "chleb",
+          "cyrillic": "хлєб",
+          "hebrew": "חלב",
+          "pl": "chleb"
+        },
+        {
+          "latin": "ryba",
+          "cyrillic": "риба",
+          "hebrew": "ריבה",
+          "pl": "ryba"
+        },
+        {
+          "latin": "mleko",
+          "cyrillic": "млеко",
+          "hebrew": "מלקו",
+          "pl": "mleko"
+        },
+        {
+          "latin": "sol",
+          "cyrillic": "соль",
+          "hebrew": "סול",
+          "pl": "sól"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multipleChoice",
+          "promptPl": "Wybierz słowo: 'woda'",
+          "correctIndex": 0,
+          "options": [
+            {
+              "latin": "voda",
+              "cyrillic": "вода",
+              "hebrew": "וודא",
+              "pl": "woda"
+            },
+            {
+              "latin": "ryba",
+              "cyrillic": "риба",
+              "hebrew": "ריבה",
+              "pl": "ryba"
+            },
+            {
+              "latin": "chleb",
+              "cyrillic": "хлєб",
+              "hebrew": "חלב",
+              "pl": "chleb"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "promptPl": "Dopasuj jedzenie do polskich słów",
+          "options": [
+            {
+              "latin": "mleko",
+              "cyrillic": "млеко",
+              "hebrew": "מלקו",
+              "pl": "mleko"
+            },
+            {
+              "latin": "sol",
+              "cyrillic": "соль",
+              "hebrew": "סול",
+              "pl": "sól"
+            },
+            {
+              "latin": "ryba",
+              "cyrillic": "риба",
+              "hebrew": "ריבה",
+              "pl": "ryba"
+            },
+            {
+              "latin": "chleb",
+              "cyrillic": "хлєб",
+              "hebrew": "חלב",
+              "pl": "chleb"
+            }
+          ]
+        },
+        {
+          "type": "typeIn",
+          "promptPl": "Wpisz po Novoslav: 'chleb' (w Twoim alfabecie)",
+          "correctIndex": 0,
+          "options": [
+            {
+              "latin": "chleb",
+              "cyrillic": "хлєб",
+              "hebrew": "חלב",
+              "pl": "chleb"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L3",
+      "title": "Podstawy 3 — Zdania i czasownik 'ljubiti'",
+      "xpReward": 25,
+      "vocab": [
+        {
+          "latin": "ja ljubim",
+          "cyrillic": "ја љубим",
+          "hebrew": "יא ל׳יובִים",
+          "pl": "kocham"
+        },
+        {
+          "latin": "ty ljubiš",
+          "cyrillic": "ти љубиш",
+          "hebrew": "תי ל׳יוביש",
+          "pl": "kochacz (ty)"
+        },
+        {
+          "latin": "on ljubi",
+          "cyrillic": "он љуби",
+          "hebrew": "און ל׳יובי",
+          "pl": "kocha (on)"
+        },
+        {
+          "latin": "voda i chleb",
+          "cyrillic": "вода и хлєб",
+          "hebrew": "וודא אִ חלב",
+          "pl": "woda i chleb"
+        },
+        {
+          "latin": "dobro",
+          "cyrillic": "добро",
+          "hebrew": "דוברא",
+          "pl": "dobrze"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multipleChoice",
+          "promptPl": "Wybierz tłumaczenie: 'ja kocham'",
+          "correctIndex": 0,
+          "options": [
+            {
+              "latin": "ja ljubim",
+              "cyrillic": "ја љубим",
+              "hebrew": "יא ל׳יובִים",
+              "pl": "kocham"
+            },
+            {
+              "latin": "ty ljubiš",
+              "cyrillic": "ти љубиш",
+              "hebrew": "תי ל׳יוביש",
+              "pl": "kochacz (ty)"
+            },
+            {
+              "latin": "on ljubi",
+              "cyrillic": "он љуби",
+              "hebrew": "און ל׳יובי",
+              "pl": "kocha (on)"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "promptPl": "Dopasuj zdania do polskich znaczeń",
+          "options": [
+            {
+              "latin": "voda i chleb",
+              "cyrillic": "вода и хлєб",
+              "hebrew": "וודא אִ חלב",
+              "pl": "woda i chleb"
+            },
+            {
+              "latin": "dobro",
+              "cyrillic": "добро",
+              "hebrew": "דוברא",
+              "pl": "dobrze"
+            },
+            {
+              "latin": "on ljubi",
+              "cyrillic": "он љуби",
+              "hebrew": "און ל׳יובי",
+              "pl": "kocha (on)"
+            },
+            {
+              "latin": "ty ljubiš",
+              "cyrillic": "ти љубиш",
+              "hebrew": "תי ל׳יוביש",
+              "pl": "kochacz (ty)"
+            }
+          ]
+        },
+        {
+          "type": "typeIn",
+          "promptPl": "Wpisz po Novoslav: 'ja kocham'",
+          "correctIndex": 0,
+          "options": [
+            {
+              "latin": "ja ljubim",
+              "cyrillic": "ја љубим",
+              "hebrew": "יא ל׳יובִים",
+              "pl": "kocham"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
